@@ -1,0 +1,16 @@
+{
+  "id": "aksdfhkja4/lumara-cans-shaders-c-20261205",
+  "title": "lumara-cans-shaders-c-20261205",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "enable_tpu": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "competition_sources": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
