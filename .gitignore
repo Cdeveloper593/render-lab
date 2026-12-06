@@ -1,0 +1,8 @@
+# Render outputs never live in git — code and config only.
+*.blend
+*.glb
+out/
+output/
+renders/
+__pycache__/
+*.log
